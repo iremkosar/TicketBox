@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{3309602B-441D-4BA0-A5D6-09AC679A22F2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{CFC9F57B-DE04-483D-8D8B-3F2F008284E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBox.Domain", "Core\TicketBox.Domain\TicketBox.Domain.csproj", "{94310687-2046-4D2C-AF45-8FA159D2A6B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBox.Application", "Core\TicketBox.Application\TicketBox.Application.csproj", "{F651521B-2042-4B7C-A4CF-8DD59E2F2E47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBox.Persistence", "Infrastructure\TicketBox.Persistence\TicketBox.Persistence.csproj", "{49F8EE21-DA6F-42F1-BBF9-C7879AF01845}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBox.WebUI", "Presentation\TicketBox.WebUI\TicketBox.WebUI.csproj", "{46AC9DCA-460B-4215-88F1-9ED6D608BEE0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94310687-2046-4D2C-AF45-8FA159D2A6B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94310687-2046-4D2C-AF45-8FA159D2A6B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94310687-2046-4D2C-AF45-8FA159D2A6B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94310687-2046-4D2C-AF45-8FA159D2A6B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F651521B-2042-4B7C-A4CF-8DD59E2F2E47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F651521B-2042-4B7C-A4CF-8DD59E2F2E47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F651521B-2042-4B7C-A4CF-8DD59E2F2E47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F651521B-2042-4B7C-A4CF-8DD59E2F2E47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49F8EE21-DA6F-42F1-BBF9-C7879AF01845}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49F8EE21-DA6F-42F1-BBF9-C7879AF01845}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49F8EE21-DA6F-42F1-BBF9-C7879AF01845}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49F8EE21-DA6F-42F1-BBF9-C7879AF01845}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46AC9DCA-460B-4215-88F1-9ED6D608BEE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46AC9DCA-460B-4215-88F1-9ED6D608BEE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46AC9DCA-460B-4215-88F1-9ED6D608BEE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46AC9DCA-460B-4215-88F1-9ED6D608BEE0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{94310687-2046-4D2C-AF45-8FA159D2A6B9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F651521B-2042-4B7C-A4CF-8DD59E2F2E47} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{49F8EE21-DA6F-42F1-BBF9-C7879AF01845} = {3309602B-441D-4BA0-A5D6-09AC679A22F2}
+		{46AC9DCA-460B-4215-88F1-9ED6D608BEE0} = {CFC9F57B-DE04-483D-8D8B-3F2F008284E6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5BB73B4D-B3D4-4F75-AEB7-621E0AD6A59B}
+	EndGlobalSection
+EndGlobal
